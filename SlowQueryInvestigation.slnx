@@ -1,1 +1,11 @@
-<Solution />
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/01-Core/">
+    <Project Path="src/01-Core/ApplicationServices/ApplicationServices.csproj" Id="57095103-02b0-423e-b6fb-888cdfebbe9b" />
+    <Project Path="src/01-Core/Domain.Models/Domain.Models.csproj" Id="c7f032c4-b259-4ba5-9407-fc025e5817d8" />
+    <Project Path="src/01-Core/Domain.Services/Domain.Services.csproj" Id="a1e73d1d-0c9a-4d49-9ecb-e28e79cb239e" />
+  </Folder>
+  <Folder Name="/src/02-Infrastructure/" />
+  <Folder Name="/src/03-API/" />
+  <Folder Name="/src/Shared/" />
+</Solution>
