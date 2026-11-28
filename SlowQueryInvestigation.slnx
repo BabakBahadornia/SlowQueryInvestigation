@@ -8,6 +8,8 @@
   <Folder Name="/src/02-Infrastructure/">
     <Project Path="src/02-Infrastructure/Domain.Practice/Domain.Practice.csproj" Id="e2d7c61b-ee88-4ebd-a5b3-25ff1701bc05" />
   </Folder>
-  <Folder Name="/src/03-API/" />
+  <Folder Name="/src/03-API/">
+    <Project Path="src/03-API/WebAPI/WebAPI.csproj" Id="7c5a2b1c-3fa6-4ae3-97b4-bca6192764ec" />
+  </Folder>
   <Folder Name="/src/Shared/" />
 </Solution>
