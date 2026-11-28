@@ -1,20 +1,24 @@
 ﻿using ApplicationServices.Dtos;
 using Domain.Models.Logics;
+using MapsterMapper;
 using MediatR;
 
 namespace ApplicationServices.Queries;
 
 internal sealed class GetOrdersQueryHandler : IRequestHandler<GetOrdersQuery, List<OrderDto>>
 {
-    private readonly IOrderRepository orderRepository;
+    private readonly IOrderRepository _orderRepository;
+    private readonly IMapper _mapper;
 
-    public GetOrdersQueryHandler(IOrderRepository orderRepository)
+    public GetOrdersQueryHandler(IOrderRepository orderRepository, IMapper mapper)
     {
-        this.orderRepository = orderRepository;
+        _orderRepository = orderRepository;
+        _mapper = mapper;
     }
 
-    public Task<List<OrderDto>> Handle(GetOrdersQuery request, CancellationToken cancellationToken)
+    public async Task<List<OrderDto>> Handle(GetOrdersQuery request, CancellationToken cancellationToken)
     {
-        throw new NotImplementedException();
+        var orders = await _orderRepository.GetAll(cancellationToken);
+        return _mapper.Map<List<OrderDto>>(orders);
     }
 }
