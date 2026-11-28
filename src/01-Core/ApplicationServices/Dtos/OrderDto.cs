@@ -1,6 +1,6 @@
-﻿namespace Domain.Models.Entities;
+﻿namespace ApplicationServices.Dtos;
 
-internal class Order
+public sealed class OrderDto
 {
     public int Id { get; set; }
     public int CustomerId { get; set; }
