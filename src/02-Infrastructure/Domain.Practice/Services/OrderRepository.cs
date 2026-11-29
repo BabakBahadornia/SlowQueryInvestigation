@@ -16,7 +16,7 @@ internal class OrderRepository : IOrderRepository
 
     public async Task<List<Order>> GetAll(CancellationToken ct)
     {
-        var orders = await _dbContext.Orders.ToListAsync(ct);
+        var orders = await _dbContext.Orders.AsNoTracking().ToListAsync(ct);
         return orders;
     }
 }

@@ -12,7 +12,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 builder.Services.AddApplicationServices();
-builder.Services.AddDomainPracticeBootstrapper(builder.Configuration);
+builder.Services.AddDomainPracticeBootstrapper(builder.Configuration, builder.Environment.IsDevelopment());
 
 
 var app = builder.Build();
