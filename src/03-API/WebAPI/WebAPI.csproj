@@ -15,4 +15,9 @@
     <Folder Include="Controllers\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\01-Core\ApplicationServices\ApplicationServices.csproj" />
+    <ProjectReference Include="..\..\02-Infrastructure\Domain.Practice\Domain.Practice.csproj" />
+  </ItemGroup>
+
 </Project>

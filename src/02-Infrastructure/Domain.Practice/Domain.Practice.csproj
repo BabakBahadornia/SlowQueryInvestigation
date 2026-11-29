@@ -20,4 +20,9 @@
     </PackageReference>
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\01-Core\Domain.Models\Domain.Models.csproj" />
+    <ProjectReference Include="..\..\Shared\Framework\Framework.csproj" />
+  </ItemGroup>
+
 </Project>

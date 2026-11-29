@@ -11,5 +11,7 @@
   <Folder Name="/src/03-API/">
     <Project Path="src/03-API/WebAPI/WebAPI.csproj" Id="7c5a2b1c-3fa6-4ae3-97b4-bca6192764ec" />
   </Folder>
-  <Folder Name="/src/Shared/" />
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/Framework/Framework.csproj" Id="4be36c65-5648-4040-af53-5cccfe046f9b" />
+  </Folder>
 </Solution>
