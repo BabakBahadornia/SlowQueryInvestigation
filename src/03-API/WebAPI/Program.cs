@@ -20,6 +20,8 @@ var app = builder.Build();
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
+    await app.Services.InitializeDevelopmentDatabaseAsync(app.Lifetime.ApplicationStopping);
+
     app.MapOpenApi();
     app.UseSwagger();
     app.UseSwaggerUI();
